@@ -19,6 +19,11 @@ chat you can never really leave without everyone noticing — and rehearsed
 a cover story for the exit. "My phone reset itself" is the believable,
 specific detail: a ready-made excuse for a punishment that never existed.
 The threat was imaginary; the consequences were self-inflicted and real.
+The arisan detail is what makes it personal rather than generic: it is a
+family money circle, so leaving is visible to relatives and awkward to
+undo, and the phone-reset excuse feels believable because it is exactly
+the small, unverifiable glitch someone would invent to avoid admitting
+they panicked over three dots.
 
 ## Run
 
