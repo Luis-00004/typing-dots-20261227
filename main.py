@@ -1,24 +1,27 @@
 #!/usr/bin/env python3
 """Typing Dots, Then Nothing — one line, written deterministically.
 
-The joke is the overreaction: the dots disappeared, but the narrator had
-already left the family arisan (rotating savings) group chat and rehearsed
-an excuse for a scolding that was never sent.
+The joke is the overreaction: three dots appear, then nothing arrives,
+but the narrator has already fled the family arisan chat to escape a
+scolding that existed only in their own head.
 
-Mechanism, beat by beat: (1) the typing dots appear, promising a message,
-then vanish, so the narrator imagines the worst unsent draft; (2) panic
-outruns evidence and the narrator leaves the family arisan chat — a group
-tied to real money and relatives who will notice the exit immediately,
-which makes the escape costlier than whatever was being typed; (3) the
-rehearsed excuse, "Sorry, my phone reset itself," is the believable
-personal detail: a small, unverifiable tech glitch that explains leaving
-without admitting fear. Nothing was ever sent, yet the narrator now has a
-real problem to explain away.
+Mechanism, beat by beat: (1) "Three dots, then nothing" sets up the
+vanished typing indicator — a message was promised, then withdrawn, so
+the narrator imagines the worst unsent draft; (2) panic outruns
+evidence and the narrator has already left the family arisan (rotating
+savings) group chat, a chat tied to real money and relatives who will
+notice the exit immediately, which makes the escape costlier than
+whatever was being typed; (3) "the scolding I invented" is the punch:
+the threat was never sent, never even written — the narrator authored
+the punishment themselves and then ran from it. The arisan detail is
+the believable personal anchor: leaving that particular chat is
+visible, awkward to undo, and exactly the kind of self-inflicted
+consequence a person creates while fleeing an imaginary one.
 """
 
 import os
 
-LINE = "Those dots vanished, but I'd already left the family arisan chat, excuse ready: 'Sorry, my phone reset itself.'"
+LINE = "Three dots, then nothing — and I'd already left the family arisan chat before the scolding I invented could arrive."
 
 
 def main() -> None:
